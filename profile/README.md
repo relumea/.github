@@ -1,18 +1,15 @@
-# Relumea
+<a href="https://relumea.ai/"><img src="relumea.png" width="1200" alt="Recovered source, proven byte for byte. Below it, a panel of lamps, one for each function of a sample binary; most are lit."></a>
 
-AI-powered reverse engineering and codebase intelligence. We build tools that turn compiled binaries back into readable, verified C source code.
+relumea recovers C from stripped binaries, recompiles each function with the original toolchain and compares the result with the original bytes. A function counts as recovered only when that comparison says so.
 
-## What we do
+[relumea.ai](https://relumea.ai/) · [Open the workbench](https://app.relumea.ai/)
 
-Relumea combines compiler-in-the-loop verification, knowledge graphs, and multi-agent AI workflows to make decompilation accurate, measurable, and collaborative.
+## Open tools
 
-## Projects
-
-| Project | What it does |
-|---------|-------------|
-| [rebrew](https://github.com/maci0/rebrew) | Compiler-in-the-loop decompilation workbench. Genetic algorithm matching, symbolic equivalence proofs, source scaffolding. |
-| [rebrew-toolchains](https://github.com/maci0/rebrew-toolchains) | Docker images for legacy compilers (MSVC 1.0-11.0, Borland, Watcom, Delphi). Pinned, reproducible, ready to mount. |
-| [recompile](https://github.com/relumea/recompile) | Compiler-as-a-service API over the toolchain zoo. Submit source, get back compiled artifacts. |
-| [recoverage](https://github.com/maci0/recoverage) | Byte-level coverage dashboard for decompilation projects. Defrag map for your decomp. |
-| [resembl](https://github.com/maci0/resembl) | Assembly code similarity search using MinHash + LSH. Find known functions in unknown binaries. |
-| [guild-rebrew](https://github.com/maci0/guild-rebrew) | Byte-identical C89 reconstruction of Europa 1400: The Guild (`server.dll`). |
+| Repository | What it does |
+| --- | --- |
+| [rebrew](https://github.com/maci0/rebrew) | Compiles C with the target's own compiler and compares each function with the original binary. |
+| [recoverage](https://github.com/maci0/recoverage) | Shows on a map which parts of a decompilation still compile to the original bytes. |
+| [resembl](https://github.com/maci0/resembl) | Finds assembly that looks like a given snippet, even from a small fragment of a function. |
+| [recompile-toolchains](https://github.com/maci0/recompile-toolchains) | Docker build files for legacy and modern C compilers, from 16-bit Microsoft C to console SDKs. It contains no compiler binaries. |
+| [guild-rebrew](https://github.com/maci0/guild-rebrew) | A C89 reconstruction of the game Europa 1400: The Guild, built and checked with rebrew. |
