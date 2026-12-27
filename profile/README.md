@@ -9,7 +9,7 @@
 
 relumea recompiles recovered C with the original compiler and compares each function with the binary. The comparison tool is open source: [rebrew](https://github.com/maci0/rebrew).
 
-[relumea.ai](https://relumea.ai/) · [Open the workbench](https://app.relumea.ai/) · [Support](https://relumea.ai/support)
+[relumea.ai](https://relumea.ai/) · [Open the web app](https://app.relumea.ai/) · [Support](https://relumea.ai/support)
 
 Anyone can create an account. Uploads, analyses and the compile API open after approval.
 
