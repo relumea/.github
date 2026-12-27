@@ -11,7 +11,7 @@ relumea recompiles recovered C with the original compiler and compares each func
 
 [relumea.ai](https://relumea.ai/) · [Open the workbench](https://app.relumea.ai/) · [Support](https://relumea.ai/support)
 
-Anyone can create an account. Uploads, analyses and the API open after approval.
+Anyone can create an account. Uploads, analyses and the compile API open after approval.
 
 ## Open source
 
